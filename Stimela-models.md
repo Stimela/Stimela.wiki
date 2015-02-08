@@ -1,4 +1,4 @@
-Below an overview of all the models that are partof Stimela can be found.
+Below an overview of all the models that are part of Stimela can be found.
 
 ## Model overview
 
